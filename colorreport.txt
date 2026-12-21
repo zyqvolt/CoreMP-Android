@@ -1,0 +1,25 @@
+BDO CPU history last 64, selection from #5. List results do not prove GPU draws.
+#0 IPL model=4625 xyz=1453.601562,-989.484375,34.437500 suppress=0
+#1 IPL model=4600 xyz=1453.601562,-989.484375,34.437500 suppress=0
+#2 IPL model=4600 xyz=1453.601562,-989.484375,34.437500 suppress=0
+#3 IPL model=4600 xyz=1453.601562,-989.484375,34.437500 suppress=0
+#4 create id=183 model=4600 xyz=1453.599976,-989.484009,34.437500 rot=0.000,0.000,0.000 draw=400.00
+#5 visibility model=4600 xyz=1453.601562,-989.484375,34.437500 area=0 type=1 result=1
+#6 list model=4600 xyz=1453.601562,-989.484375,34.437500 area=0 type=1 result=0
+frame=2401 clock=15:00 weather old/new/forced=13/13/13 DN=0
+BDO xyz=1453.599976,-989.484009,34.437500
+
+model=4600 position=1453.600,-989.484,34.438 distance=43.73 path=custom entityFlags=88200085
+pipeline=0xb4000074dd0a1dd8 native=CCustomBuildingDNPipeline::CustomPipeRenderCB+0x38bcf8 submittedFlags=0100022f atomicCallback=GTA+0x2b9b08
+geometry=0100022f vertices=2634
+vertex[0] prelit=unavailable day=0,0,0,0 night=65,66,66,255
+vertex[1317] prelit=unavailable day=0,0,0,0 night=26,22,19,255
+vertex[2633] prelit=unavailable day=0,0,0,0 night=202,179,119,255
+meshes=13
+mesh[0] desc=100022f stride=0 vertices=0 array=0 vbo=b40000741d334710 vertexAlpha=0 RGBA=255,255,255,255 ambient/specular/diffuse=1,0,1 texture=staddoors1 raster=128x128x24 format=86 private=0000
+mesh[1] desc=100022f stride=0 vertices=0 array=0 vbo=b40000741d334710 vertexAlpha=0 RGBA=255,255,255,255 ambient/specular/diffuse=1,0,1 texture=silk5-128x128 raster=64x64x32 format=85 private=0020
+mesh[2] desc=100022f stride=0 vertices=0 array=0 vbo=b40000741d334710 vertexAlpha=0 RGBA=255,255,255,255 ambient/specular/diffuse=1,0,1 texture=concretemanky raster=256x256x24 format=86 private=0040
+RW before [8]=1 [10]=5 [11]=6 [12]=1 [14]=1
+before lighting=1 flags=00020422 interp=0 GlobalColor=0,0,0,1 AmbientLightColor=1.5,1.5,1.5,1.5 MaterialAmbient=0.392,0.375,0.375,1 MaterialDiffuse=1,1,1,1 MaterialEmissive=0,0,0,1
+after lighting=1 flags=00020422 interp=0 GlobalColor=0,0,0,1 AmbientLightColor=1.5,1.5,1.5,1.5 MaterialAmbient=0.0782,0.0427,0.0427,1 MaterialDiffuse=1,1,1,1 MaterialEmissive=0,0,0,1
+end lamp draws=0 other draws=1
